@@ -11,19 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
 <div id="loading">
-
-    <h1>Loading something special... 💖</h1>
-
+<h1>Loading something special... 💖</h1>
 </div>
 
 <section id="intro" class="page hidden">
-
 <div class="card">
 
 <h1>Hi, Tamara... 🌸</h1>
@@ -31,37 +27,26 @@
 <p>I have something to ask you.</p>
 
 <button id="continueBtn">
-
 Continue ➜
-
 </button>
 
 </div>
-
 </section>
 
 <section id="question" class="page hidden">
 
 <div class="card">
 
-<h1>
-
-Will you go on a date with me? 💗
-
-</h1>
+<h1>Will you go on a date with me? 💗</h1>
 
 <div class="buttons">
 
 <button id="yes">
-
 YES ❤️
-
 </button>
 
 <button id="no">
-
 NO 🙈
-
 </button>
 
 </div>
@@ -74,20 +59,100 @@ NO 🙈
 
 <div class="card">
 
-<h1>🥹💖 YAYYY!!</h1>
+<h1>🥹💖</h1>
+
+<h2>YAYYY!!</h2>
 
 <p>
-
 Now let's pick our date ✨
-
 </p>
 
 <div class="calendar">
 
-<div class="month">
+<h3>August 2026</h3>
 
-August 2026
+<div class="days">
+    <button class="day disabled">1</button>
+<button class="day disabled">2</button>
+<button class="day disabled">3</button>
+<button class="day disabled">4</button>
+<button class="day disabled">5</button>
+<button class="day disabled">6</button>
+<button class="day disabled">7</button>
+<button class="day disabled">8</button>
+<button class="day disabled">9</button>
+
+<button class="day active" id="dateBtn">
+10 ❤️
+</button>
+
+<button class="day disabled">11</button>
+<button class="day disabled">12</button>
+<button class="day disabled">13</button>
+<button class="day disabled">14</button>
+<button class="day disabled">15</button>
+<button class="day disabled">16</button>
+<button class="day disabled">17</button>
+<button class="day disabled">18</button>
+<button class="day disabled">19</button>
+<button class="day disabled">20</button>
+<button class="day disabled">21</button>
+<button class="day disabled">22</button>
+<button class="day disabled">23</button>
+<button class="day disabled">24</button>
+<button class="day disabled">25</button>
+<button class="day disabled">26</button>
+<button class="day disabled">27</button>
+<button class="day disabled">28</button>
+<button class="day disabled">29</button>
+<button class="day disabled">30</button>
+<button class="day disabled">31</button>
 
 </div>
 
-<div class="days">
+</div>
+
+</section>
+
+<section id="finalPage" class="page hidden">
+
+<div class="card">
+
+<h1>🥹</h1>
+
+<h2>Perfect!</h2>
+
+<p>
+
+Just be ready... 🥰
+
+</p>
+
+<h3>
+
+I'll take care of the rest. ❤️
+
+</h3>
+
+<span>
+
+See you soon, Tamara. 🤍
+
+</span>
+
+</div>
+
+</section>
+
+<canvas id="confetti"></canvas>
+
+<audio id="music">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
